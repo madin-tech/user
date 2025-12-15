@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <section class="pb-[40px]">
+      <header class="bg-[#FCFCFC] ">
+        <div class="flex flex-row container mx-auto px-[130px] py-[36px] ">
+          <img src="./assets/icons/left.svg" alt="" />
+          <h6 class="cursor-pointer">Назад</h6>
+        </div>
+      </header>
+      <div class="container mx-auto px-[130px] flex flex-col gap-[24px] mt-[40px]">
+        <h2 class="font-[600] text-[40px] leading-[48px] text-[#272B30]">Добавить пациента </h2>
+        <form id="form" class="flex flex-col gap-4 bg-[#FCFCFC] p-[24px] rounded-[8px]">
+            <div class="flex gap-[18px] items-center">
+                <img src="./assets/images/tag.png" alt="">
+                <h6 class="font-[600] text-[20px] leading-[32px] text-[#1A1D1F]">Личная информация</h6>
+            </div>
+            <div class="flex flex-row justify-between items-center">
+                <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Имя</h6>
+                    <input id="name" type="text" class="placeholder-[400] font-[500] text-[14px] leading-[24px] placeholder-[#9A9FA5] text-[#33383F] bg-[#F4F4F4] py-[12px] pl-[12px] pr-[200px] rounded-[12px]" placeholder="John" >
+                </div>
+                <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Фамилия</h6>
+                    <input id="lastname" type="text" class="placeholder-[400] font-[500] text-[14px] leading-[24px] placeholder-[#9A9FA5] text-[#33383F] bg-[#F4F4F4] py-[12px] pl-[12px] pr-[200px] rounded-[12px]" placeholder="Johnaton" >
+                </div>
+                <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Отчество</h6>
+                    <input id="dadName" type="text" class="placeholder-[400] font-[500] text-[14px] leading-[24px] placeholder-[#9A9FA5] text-[#33383F] bg-[#F4F4F4] py-[12px] pl-[12px] pr-[200px] rounded-[12px]" placeholder="Filbert" >
+                </div>
+            </div>
+                <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Номер телефона</h6>
+                    <input id="phone" type="tel" class="placeholder-[400] font-[500] text-[14px] leading-[24px] placeholder-[#9A9FA5] text-[#33383F] bg-[#F4F4F4] py-[12px] pl-[12px] w-full rounded-[12px]" placeholder="+998 " >
+                </div>
+                    <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Дата рождения</h6>
+                   <div class=" border-[2px] flex flex-row gap-[12px] border-[#EFEFEF] py-[12px] pl-[12px] pr-[230px] rounded-[12px]">
+                    <img src="./assets/icons/calendar.svg" alt="">
+                     <input id="birthday" type="text" class="placeholder-[400] font-[500] text-[14px] leading-[24px] placeholder-[#9A9FA5] text-[#33383F] bg-transparent" placeholder="Filbert" >
+                   </div>
+                </div>
+                     <div class="flex flex-col gap-[14px] items-start ">
+                    <h6 class="font-[600] text-[14px] leading-[24px] text-[#33383F]">Адрес</h6>
+                    <input id="address" type="text" class="placeholder-[400] font-[500] placeholder-[#9A9FA5] text-[#33383F] leading-[24px] bg-[#F4F4F4] py-[12px] pl-[12px] w-full rounded-[12px]" >
+                </div>
+               <div class="flex justify-start">
+                 <button id="submitBtn" type="submit" class="py-[12px] px-[20px] bg-[#2A85FF] text-[#FCFCFC] font-[700] text-[15px] leading-[24px] rounded-[12px]">Сохранить</button>
+               </div>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <header class="bg-[#FCFCFC] py-[24px]">
+        <div
+          class="container mx-auto px-[130px] flex flex-row justify-between items-center"
+        >
+          <div
+            class="bg-[#F4F4F4] px-[8px] py-[8px] flex flex-row items-center gap-[12px] p-[8px] rounded-[12px]"
+          >
+            <img src="./assets/icons/search.svg" alt="" />
+            <input
+              type="text"
+              class="font-[600] text-[15px] leading-[24px] text-[#9A9FA5] bg-transparent"
+              placeholder="Поиск пациентов"
+            />
+            <div class="py-[4px] bg-[#FFFFFF] px-[12px]">
+              <h6 class="font-[600] text-[16px] leading-[24px] text-[#1A1D1F]">
+                Ctrl + F
+              </h6>
+            </div>
+          </div>
+          <div class="flex flex-row gap-[16px] items-center">
+            <button
+              class="bg-[#F4F4F4] px-[20px] py-[8px] flex flex-row items-center gap-[10px] p-[8px] rounded-[12px]"
+            >
+              <img src="./assets/icons/headerCalendar.svg" alt="" />
+              <h6 class="font-[700] text-[15px] leading-[24px] text-[#252C32]">
+                Добавить встречу
+              </h6>
+            </button>
+            <button
+              class="px-[20px] py-[8px] flex flex-row items-center gap-[8px] p-[8px] rounded-[12px] bg-[#2A85FF]"
+            >
+              <img src="./assets/icons/addIcon.svg" alt="" />
+              <h6 class="font-[700] text-[15px] leading-[24px] text-[#FCFCFC]">
+                Добавить пациента
+              </h6>
+            </button>
+          </div>
+        </div>
+      </header>
+      <div
+        class="container mx-auto px-[130px] mt-[40px] flex flex-row items-start gap-[32px] pb-[73px]"
+      >
+        <div class="flex flex-col gap-[8px] ">
+          <h2 class="font-[600] text-[40px] leading-[48px] mb-[16px]">
+            Главная
+          </h2>
+          <div
+            class="bg-[#FCFCFC] p-[24px] flex flex-col gap-[32px] rounded-[8px]"
+          >
+            <div class="flex flex-row justify-between">
+              <div class="flex flex-row gap-[16px] items-center">
+                <img src="./assets/images/orange.png" alt="" />
+                <h6
+                  class="font-[600] text-[20px] leading-[32px] text-[#1A1D1F]"
+                >
+                  Обзор
+                </h6>
+              </div>
+              <select
+                name=""
+                id=""
+                class="py-[8px] px-[16px] border-[2px] rounded-[12px] border-[#EFEFEF]"
+              >
+                <option
+                  value="Все время"
+                  class="text-[#6F767E] font-[600] text-[14px] leading-[24px]"
+                >
+                  Все время
+                </option>
+              </select>
+            </div>
+            <div
+              class="flex flex-col items-start p-[20px] rounded-[20px] border-[#F4F4F4] border-[10px]"
+            >
+              <h6 class="font-[600] text-[13px] leading-[16px] text-[#6F767E]">
+                Количество пациентов
+              </h6>
+              <h1 class="font-[600] text-[48px] leading-[48px] text-[#1A1D1F]">
+                1024
+              </h1>
+            </div>
+            <div class="flex flex-col gap-[24px]">
+              <h6 class="font-[500] text-[15px] leading-[16px] text-[#6F767E]">
+                Cегодняшние встречи
+              </h6>
+              <div class="flex flex-row gap-[16px]">
+                <div
+                  class="flex flex-col gap-[12px] items-start py-[12px] pl-[12px] pr-[90px] border-[1px] border-[#00000012]"
+                >
+                  <div class="flex flex-col gap-[4px]">
+                    <b
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                      >Абдулла Исмалиов</b
+                    >
+                    <a href="tel:+998998899987">+998 99 889 99 87</a>
+                  </div>
+                  <h6
+                    class="font-[600] text-[14px] leading-[24px] text-[#6F767E]"
+                  >
+                    24 Мая в : 08:00
+                  </h6>
+                  <div class="py-[4px] px-[8px] bg-[#EFEFEF] rounded-[6px]">
+                    <h5
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                    >
+                      **UZS
+                    </h5>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col gap-[12px] items-start py-[12px] pl-[12px] pr-[90px] border-[1px] border-[#00000012]"
+                >
+                  <div class="flex flex-col gap-[4px]">
+                    <b
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                      >Абдулла Исмалиов</b
+                    >
+                    <a href="tel:+998998899987">+998 99 889 99 87</a>
+                  </div>
+                  <h6
+                    class="font-[600] text-[14px] leading-[24px] text-[#6F767E]"
+                  >
+                    24 Мая в : 08:00
+                  </h6>
+                  <div class="py-[4px] px-[8px] bg-[#EFEFEF] rounded-[6px]">
+                    <h5
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                    >
+                      **UZS
+                    </h5>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col gap-[12px] items-start py-[12px] pl-[12px] pr-[90px] border-[1px] border-[#00000012]"
+                >
+                  <div class="flex flex-col gap-[4px]">
+                    <b
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                      >Абдулла Исмалиов</b
+                    >
+                    <a href="tel:+998998899987">+998 99 889 99 87</a>
+                  </div>
+                  <h6
+                    class="font-[600] text-[14px] leading-[24px] text-[#6F767E]"
+                  >
+                    24 Мая в : 08:00
+                  </h6>
+                  <div class="py-[4px] px-[8px] bg-[#EFEFEF] rounded-[6px]">
+                    <h5
+                      class="font-[700] text-[15px] leading-[24px] text-[#1A1D1F]"
+                    >
+                      **UZS
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a
+              href=""
+              class="font-[600] text-[13px] leading-[16px] text-[#529BFD]"
+              >Посмотреть все</a
+            >
+          </div>
+          <div
+            class="bg-[#FCFCFC] p-[24px] flex flex-col gap-[32px] rounded-[8px]"
+          >
+            <div class="flex flex-row justify-between">
+              <div class="flex flex-row gap-[16px] items-center">
+                <img src="./assets/images/violet.png" alt="" />
+                <h6
+                  class="font-[600] text-[20px] leading-[32px] text-[#1A1D1F]" 
+                >
+                  Пациенты
+                </h6>
+              </div>
+              <select
+                name=""
+                id=""
+                class="py-[8px] px-[16px] border-[2px] rounded-[12px] border-[#EFEFEF]"
+              >
+                <option
+                  value="Все время"
+                  class="text-[#6F767E] font-[600] text-[14px] leading-[24px]"
+                >
+                  Последние 7 дней
+                </option>
+              </select>
+            </div>
+            <table class="w-full">
+              <thead class="border-b-[1px] border-b-[#EFEFEF]">
+                <tr class="text-left">
+                  <th class="pb-[24px]">Информация пациента</th>
+                  <th>Сумма</th>
+                  <th>Время бронировки</th>
+                </tr>
+              </thead>
+              <tbody id="list" class="border-b-[1px] border-b-[#EFEFEF]" >
+
+              </tbody>
+            </table>
+            <div class="flex items-center justify-center ">
+              <div
+                class="flex flex-row gap-[8px] border-[2px] border-[#EFEFEF] py-[8px] px-[16px] rounded-[8px] "
+              >
+                <img  src="./assets/icons/loading.png" class="cursor-pointer" alt="" />
+                <p class="cursor-pointer">Загрузить больше</p>
+              </div>
+            </div>
+          </div>
+        </div>
+<div class="flex justify-end items-start mt-[70px]">
+  <img src="./assets/images/calendar.png" alt="">
+</div>
+      </div>
+    </section>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

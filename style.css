@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4F4F4;
+}
+input, select{
+    outline: none;
+}
+.patients:hover{
+    background-color: #F4F4F4;
+    border-radius: 12px;
+}
+.patients:hover .show{
+  opacity: 100%;
+
+}
+.show{
+    transition: all 0.3s linear;
+}
+.show:hover .show {
+    opacity: 100%;
+}
+.patients{
+    vertical-align: middle;
+    transition: all 0.3s linear;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
